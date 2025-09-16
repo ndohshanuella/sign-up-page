@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport"
+    content="width=device-width,initial-scale=1.0"/>
+<title>login page</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <div class="containers">
+        <h1>sign up</h1>
+        <div>
+            
+            <form id="loginForm" class="form" action="./process.php" method="POST">
+              <label>FirstName:</label><br>
+              <input type="text" id="firstName" placeholder=""required> <br>
+               <label>LastName:</label><br>
+              <input type="text" id="lastName" placeholder=""required> <br>
+               <label>place of birth:</label><br>
+               <input type="text" id="pob" placeholder="" required> <br>
+               <label>Date of birth:</label>
+               <input type="date" id="Date of birth" name="" required>
+               <label>Gender</label>
+               <select id="gender" name="gender" required>
+               <option value="">Select</option>
+               <option value="female">Female</option>
+               <option value="male">Male</option>
+            </select>
+               <label>Email:</label><br>
+               <input type="email" id="email" placeholder ="eg.shanuellandoh@gmail.com" required class="email"> <br>
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4"></textarea>
+               <label>Password</label>
+               <input type="password" id="password" placeholder ="password" required>
+       </div>
+            <button type="submit">Submit</button>
+        </form>
+</div>
+</body>
+</html>
