@@ -15,25 +15,25 @@
             
             <form id="loginForm" class="form" action="./process.php" method="POST">
               <label>FirstName:</label><br>
-              <input type="text" id="firstName" placeholder=""required> <br>
+              <input type="text" id="firstName" placeholder=""required name="firstName"> <br>
                <label>LastName:</label><br>
-              <input type="text" id="lastName" placeholder=""required> <br>
+              <input type="text" id="lastName" placeholder=""required name="lastName"> <br>
                <label>place of birth:</label><br>
-               <input type="text" id="pob" placeholder="" required> <br>
+               <input type="text" id="pob" placeholder="" required name="placeOfBirth"> <br>
                <label>Date of birth:</label>
-               <input type="date" id="Date of birth" name="" required>
+               <input type="date" id="Date of birth" placeholder=""  required name="dateOfBirth">
                <label>Gender</label>
-               <select id="gender" name="gender" required>
+               <select id="gender" name="gender"placeholder=""  required name="gender">
                <option value="">Select</option>
                <option value="female">Female</option>
                <option value="male">Male</option>
             </select>
                <label>Email:</label><br>
-               <input type="email" id="email" placeholder ="eg.shanuellandoh@gmail.com" required class="email"> <br>
+               <input type="email" id="email" placeholder="" required name="email" > <br>
               <label for="message">Message</label>
-              <textarea id="message" name="message" rows="4"></textarea>
+              <textarea id="message" name="message" rows="4"></textarea >
                <label>Password</label>
-               <input type="password" id="password" placeholder ="password" required>
+               <input type="password" id="password" placeholder ="password" required name="passWord">
        </div>
             <button type="submit">Submit</button>
         </form>
